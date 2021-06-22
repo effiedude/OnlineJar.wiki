@@ -13,4 +13,12 @@
 `      maven {url'https://jitpack.io'}  
 `}
 ##### 6.引用指定**标记**的在线库
-implementation 'com.github.ZYFDude:OnlineJar:1.0.1'
+implementation 'com.github.effiedude:OnlineJar:1.0.1'
+##### 7.架构包内部依赖私有子仓库解决方案
+指定仓库地址的同时一并设置登录仓库Token[传送门一](https://jitpack.io/private#auth)[传送门二](https://jitpack.io/docs/PRIVATE/)
+`maven
+`{
+`   url'https://jitpack.io'
+`   credentials{ username 'jp_nsqeiq0rjdvafvgo4l1270qu1e'}
+`}
+
