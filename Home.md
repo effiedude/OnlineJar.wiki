@@ -20,5 +20,5 @@ implementation 'com.github.effiedude:OnlineJar:1.0.1'
 `{
 `   url'https://jitpack.io'
 `   credentials{ username 'AUTHxTOKEN'}
-`}
+}
 
